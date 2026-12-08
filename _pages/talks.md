@@ -36,7 +36,6 @@ An AI-enabled testbed for Wireless+AI_](/assets/pdf/talks/2025-12-06-AI4NextG-Sa
 - [2025-08-13] [_Communication against restricted adversaries: between Shannon and Hamming_](/assets/pdf/talks/2025-08-13_UniMelb_DL_Sarwate_AVCs), University of Melbourne (Melbourne, Austalia)
   * [2025-08-07] [University of Sydney](/assets/pdf/talks/2025-08-07_USyd_DL_Sarwate_AVCs.pdf) (Sydney, Australia)
   * [2024-07-24] [Chinese University of Hong Kong (CUHK)](/assets/pdf/talks/2025-07-24_Sarwate ITSOC_DL_AVCs.pdf) (Hong Kong SAR, China)
-  * 
 
 - [2025-07-31] [*Flexible Tensor Decompositions for Learning and Optimization*](/assets/pdf/talks/2025-07-31_Sarwate ITSOC_DL_SWJiaotongU.pdf), Southwest Jiaotong University (Chengdu, China)
    * [2025-04-07] [IIT-Hyderabad](/assets/pdf/talks/2025-04-10_Sarwate_Tensors_IITH.pdf) (Hyderabad, Telangana, India)

@@ -79,7 +79,7 @@ Here is a list of previous students, postdocs, and visitors who have worked with
 - Akshar Vedantham (Rutgers University), [WINLAB Summer Internship](https://www.winlab.rutgers.edu/prospective-students/summer-internship/)
 - Kirthana Ram (Rutgers University), Summer 2024, [WINLAB Summer Internship](https://www.winlab.rutgers.edu/prospective-students/summer-internship/)
 - Varun Kota (University of Maryland), Summer 2024, [WINLAB Summer Internship](https://www.winlab.rutgers.edu/prospective-students/summer-internship/)
-- [Irina Mukhametzhanova](https://www.linkedin.com/in/irina-mukhametzhanova-4614b71b3) (Rutgers), Fall 2023 - Spring 2024 [Aresty Program](https://aresty.rutgers.edu)
+- [Irek Mukhametzhanova](https://www.linkedin.com/in/irina-mukhametzhanova-4614b71b3]) (Rutgers), Fall 2023 - Spring 2024 [Aresty Program](https://aresty.rutgers.edu)
 - Haider Abdelrahman (Rutgers), Summer 2023 [WINLAB Summer Internship](https://www.winlab.rutgers.edu/prospective-students/summer-internship/)
 - [Yunhyuk Chang](https://www.linkedin.com/in/yunhyuk-chang-356715202) (Rutgers), Summer 2023 [WINLAB Summer Internship](https://www.winlab.rutgers.edu/prospective-students/summer-internship/)
 - Nicholas DiGirolamo (Rutgers), Summer 2023 [Aresty Program](https://aresty.rutgers.edu)
